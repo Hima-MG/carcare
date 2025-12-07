@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1000322275534",
+    "project_id": "carcare-3a3b8",
+    "storage_bucket": "carcare-3a3b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1000322275534:android:f5070ac63aaed2bfe7d89f",
+        "android_client_info": {
+          "package_name": "com.example.carcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDketYB5osLlj0me8Wwi5wYUPMYwdnlQ5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
